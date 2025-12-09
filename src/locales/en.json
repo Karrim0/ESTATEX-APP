@@ -1,0 +1,24 @@
+{
+  "nav": {
+    "list_property": "List Property",
+    "login": "Sign in",
+    "buy": "Buy",
+    "rent": "Rent"
+  },
+  "home": {
+    "found_results": "properties found",
+    "filters": {
+      "price": "Price",
+      "type": "Type",
+      "beds": "Beds",
+      "more": "Filters"
+    }
+  },
+  "property": {
+    "beds": "beds",
+    "baths": "baths",
+    "sqft": "sqft",
+    "night": "night",
+    "month": "month"
+  }
+}

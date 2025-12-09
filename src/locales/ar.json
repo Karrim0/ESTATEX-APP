@@ -1,0 +1,24 @@
+{
+  "nav": {
+    "list_property": "أضف عقارك",
+    "login": "دخول",
+    "buy": "شراء",
+    "rent": "إيجار"
+  },
+  "home": {
+    "found_results": "عقارات متاحة",
+    "filters": {
+      "price": "السعر",
+      "type": "النوع",
+      "beds": "غرف",
+      "more": "تصفية"
+    }
+  },
+  "property": {
+    "beds": "سرير",
+    "baths": "حمام",
+    "sqft": "متر",
+    "night": "ليلة",
+    "month": "شهر"
+  }
+}
